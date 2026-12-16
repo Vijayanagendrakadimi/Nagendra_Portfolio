@@ -22,7 +22,7 @@ const Experience: React.FC = () => {
       title: 'Cloud and AI Platform Engineer',
       company: 'CJSS Technologies Pvt Ltd',
       location: 'Hyderabad, India',
-      period: 'January 2025 - Present',
+      period: 'November 2024 - Present',
       description: [
         'Designed and developed enterprise AI applications and backend services using Java, Spring Boot, Python, FastAPI, AWS Bedrock, and LangChain, exposing REST APIs consumed by React frontends.',
         'Built end-to-end Retrieval-Augmented Generation (RAG) pipelines covering document ingestion, chunking, embedding generation, semantic retrieval, reranking, and grounded response generation.',
@@ -50,7 +50,7 @@ const Experience: React.FC = () => {
   ];
 
   const certifications = [
-    {title:'AWS Certified Cloud Practitioner',issuer:'Amazon Web Services',date:'',icon:'☁️'},
+    {title:'AWS Certified Cloud Practitioner',issuer:'Amazon Web Services',date:'Issued 2025',icon:'☁️'},
     {
       title: 'AWS Certified AI Practitioner',
       issuer: 'Amazon Web Services',
