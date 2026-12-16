@@ -1,0 +1,1 @@
+export default function SectionTitle({title,subtitle}:{title:string;subtitle?:string}){return <div className="secTitle"><div className="kicker">{subtitle}</div><h2>{title}</h2></div>}

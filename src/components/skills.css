@@ -1,0 +1,26 @@
+#skills .skillHeading{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-bottom:42px}
+#skills .secTitle h2{margin-bottom:0}
+.skillFind,.skillMenu button,.skillMeta,.skillMeta label,.skillRows li{display:flex;align-items:center}
+.skillFind{border:1px solid #314353;border-radius:10px;gap:12px;padding:13px 16px;background:#0b1521;color:#91adbf;max-width:100%;width:280px}
+.skillFind:focus-within{border-color:var(--a)}
+.skillFind input{background:none;outline:none;min-width:0;flex:1;color:white;font-size:16px}
+.skillLayout{display:grid;grid-template-columns:minmax(220px,24%) 1fr;gap:5%}
+.skillMenu{display:flex;flex-direction:column;gap:6px}
+.skillMenu button{padding:18px;gap:15px;color:#acbecf;font-size:16px;font-weight:500;transition:.2s;border-left:3px solid transparent;border-radius:0 10px 10px 0}
+.skillMenu button:hover{background:#12202c;color:white}
+.skillMenu button[aria-pressed=true]{color:var(--tone);border-color:var(--tone);background:linear-gradient(90deg,color-mix(in srgb,var(--tone) 13%,transparent),transparent)}
+.skillPane{min-width:0}
+.skillFeature{position:relative;isolation:isolate;overflow:hidden;padding:28px 30px;border-radius:16px;background:linear-gradient(115deg,#101e2c,color-mix(in srgb,var(--tone) 10%,#07101b));animation:revealSkill .35s ease-out}
+.skillFeature svg{position:absolute;right:-4%;width:40%;height:100%;top:0;stroke:var(--tone);fill:none;opacity:.75;mask-image:linear-gradient(90deg,transparent,#000 45%);z-index:-1}
+.skillFeature h3{font-size:clamp(21px,2vw,30px);line-height:1.2;letter-spacing:-.035em;font-weight:600;max-width:70%}
+.skillFeature p{margin-top:12px;color:#bdcfde;max-width:66%;line-height:1.6}
+.skillMeta{margin:28px 0 10px;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.skillMeta span{font:13px monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--tone)}
+.skillMeta label{color:#becddc;gap:8px;font-size:14px;cursor:pointer}
+.skillMeta input{accent-color:var(--tone);width:16px;height:16px}
+.skillRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.skillRows li{justify-content:space-between;border-top:1px solid #203141;gap:12px;line-height:1.45;padding:17px 0;overflow-wrap:anywhere}
+.skillRows small{font:13px monospace;white-space:nowrap;color:#a2b8cb}
+@keyframes revealSkill{from{opacity:.35;transform:translateY(6px)}}
+@media(max-width:1120px){.skillRows{grid-template-columns:1fr}.skillLayout{gap:3%}}
+@media(max-width:850px){#skills .skillHeading{align-items:stretch;flex-direction:column;margin-bottom:22px}.skillFind{width:100%}.skillLayout{display:block}.skillMenu{flex-direction:row;flex-wrap:wrap;gap:6px;margin-bottom:22px}.skillMenu button{padding:10px;gap:7px;font-size:14px;border:1px solid #253749;border-radius:8px}.skillMenu svg{width:16px}.skillFeature{padding:22px}.skillFeature p,.skillFeature h3{max-width:none}.skillFeature svg{opacity:.12;width:70%}.skillRows li{font-size:15px}.skillRows small{font-size:12px}}
